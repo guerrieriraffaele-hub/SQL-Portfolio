@@ -5,7 +5,7 @@ Questa repository raccoglie una serie di query SQL commentate che coprono scenar
 Le query derivano da esercizi guidati svolti senza includere i database originali né gli script di creazione delle tabelle (`CREATE TABLE`). Ogni query è accompagnata da commenti esplicativi sull'obiettivo e sulle logiche applicate per renderla immediatamente leggibile.
 
 # Struttura del progetto
-EserciziSQL — File unico contenente le query numerate, formattate e commentate.
+EserciziSQL.SQL — File unico contenente le query numerate, formattate e commentate.
 
 # Dialetto SQL di riferimento
 * **PostgreSQL** (in particolare per la sintassi `UPDATE ... FROM` e la gestione di `SUBSTRING`/`ROUND`).
